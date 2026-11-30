@@ -17,7 +17,7 @@ The recipe is an original, untested teaching example, not a kitchen-tested recip
 
 ## Interactive components
 
-The exercises use the interactive components proposed in [agentschools/course-spec#20](https://github.com/agentschools/course-spec/pull/20), which is open and unmerged. They're pinned to its head commit, [83d8717](https://github.com/agentschools/course-spec/blob/83d8717ad88a8b0b2a028e20c802ab92733758be/SPEC.md#interactive-components), and `script/test` lints the course against it.
+The exercises use the interactive components proposed in [agentschools/course-spec#20](https://github.com/agentschools/course-spec/pull/20), which is open and unmerged. They're pinned to its head commit, [83d8717](https://github.com/agentschools/course-spec/blob/83d8717ad88a8b0b2a028e20c802ab92733758be/SPEC.md#interactive-components), as a dev dependency in `package.json`. The tests lint the course with it and check the components with its parser. See [AGENTS.md](AGENTS.md) for how to run them.
 
 - `course-question`: each exercise has two sections separated by a `---` break, and each section ends with an open question. Its `<goal>` tells the agent what to listen for and when to wait instead of moving on.
 - `course-quiz`: True/False on lining the pan, multiple choice on mixing, doneness and serving, and a short answer on how long to keep baking. The stop-mixing quiz is `required`; the rest are practice.
