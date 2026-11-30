@@ -1,4 +1,6 @@
 #!/bin/sh
 set -eu
 cd "$(dirname "$0")/.."
+# Lint against the course-spec commit pinned in README.md (agentschools/course-spec#20).
+npx --yes github:agentschools/course-spec#83d8717ad88a8b0b2a028e20c802ab92733758be lint .
 node --test
