@@ -1,0 +1,5 @@
+#!/bin/sh
+# Install the pinned course-spec linter and parser.
+set -eu
+cd "$(dirname "$0")/.."
+npm ci --no-audit --no-fund

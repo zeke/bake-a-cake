@@ -1,0 +1,14 @@
+{
+  "name": "bake-your-first-cake",
+  "private": true,
+  "type": "module",
+  "description": "An example agent-guided baking course in the Agent Schools course format.",
+  "scripts": {
+    "lint": "course-spec lint .",
+    "test": "script/test"
+  },
+  "devDependencies": {
+    "@agentschools/course-spec": "github:agentschools/course-spec#83d8717ad88a8b0b2a028e20c802ab92733758be",
+    "zod": "4.5.4"
+  }
+}

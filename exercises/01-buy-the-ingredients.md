@@ -1,6 +1,7 @@
 ---
 description: "Gather everything for a single-layer vanilla cake before you begin."
 agent-instructions: |
+  Ask each interactive component when you reach it and wait for the learner's reply. Show quiz prompts and choices as written, in order. Answers and explanations are knowledge checks, never proof that a kitchen action happened.
   Adapt to the learner's preferred detail level: for just the next step, give one short action; for explain why, explain the relevant technique before that action. Confirm the specified equipment is available and pause for incompatible pan or oven setups. Let the learner change detail level anytime.
   Ask the learner to check each ingredient and tool, noting any missing items or allergies. Completion waits for their confirmation that the listed ingredients and required pan/tools are available. Do not purchase anything.
 ---
@@ -11,7 +12,24 @@ agent-instructions: |
 
 Use a 20 cm (8 inch) round cake pan at least 5 cm (2 inches) deep, parchment, kitchen scales, two mixing bowls, a whisk, a flexible spatula, a skewer, dry oven mitts, and a cooling rack. Check that your oven can use a conventional (non-fan) setting.
 
-Continue the conversation: Which equipment detail would you like to check before gathering the ingredients?
+<course-matching id="equipment-uses">
+  <prompt>What is each piece of equipment for?</prompt>
+  <target id="measure">Measuring the ingredients</target>
+  <target id="line">Lining the pan</target>
+  <target id="test">Testing the center for doneness</target>
+  <target id="handle">Handling the hot pan</target>
+  <target id="cool">Cooling the cake</target>
+  <item match="measure">Kitchen scales</item>
+  <item match="line">Parchment</item>
+  <item match="test">Skewer</item>
+  <item match="handle">Dry oven mitts</item>
+  <item match="cool">Cooling rack</item>
+</course-matching>
+
+<course-question id="equipment">
+  <prompt>Which equipment detail would you like to check before gathering the ingredients?</prompt>
+  <goal>Find out whether the student has the specified pan and a conventional oven setting. If they ask about lining the pan, explain that baking parchment is used, not wax paper. If their pan or oven differs, pause and point them to the equipment requirements and their oven manual. Don't assume a different setup uses the same method.</goal>
+</course-question>
 
 ---
 
@@ -53,4 +71,7 @@ Check that the baking powder is within date. Read labels for wheat, eggs, milk, 
 
 Tell your agent when you have everything. You can gather items you already own rather than buying duplicates.
 
-Continue the conversation: What did you find when checking ingredient labels and equipment, and are you ready to prepare the oven?
+<course-question id="ingredients">
+  <prompt>What did you find when checking ingredient labels and equipment, and are you ready to prepare the oven?</prompt>
+  <goal>Move on to preparing the oven once the student reports they checked the labels and have the ingredients and equipment. If an item is missing or an allergy question is unresolved, stay with the ingredient list until it's resolved. This draft hasn't tested substitutions.</goal>
+</course-question>

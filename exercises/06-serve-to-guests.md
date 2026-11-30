@@ -1,7 +1,7 @@
 ---
 description: "Share the cake and reflect on what you will try next time."
 agent-instructions: |
-  Use the authored pop quiz as optional practice, preserving its choice order and stable IDs. Ask for one answer, wait, then give the selected feedback. Never use a quiz answer as proof of physical completion.
+  Ask each interactive component when you reach it and wait for the learner's reply. Show quiz prompts and choices as written, in order. Answers and explanations are knowledge checks, never proof that a kitchen action happened.
   Adapt to the learner's preferred detail level: for just the next step, give one short action; for explain why, explain the relevant technique before that action. Confirm the specified equipment is available and pause for incompatible pan or oven setups. Let the learner change detail level anytime.
   Check learner reports serving or preparing the cake for serving, communicating ingredients/allergens and storage needs. Ask one brief reflection. Offer kitchen cleanup without blocking completion. Never imply guests ate it without learner confirmation.
 ---
@@ -32,29 +32,19 @@ This 20-second AI-generated illustration supports the technique above; it is not
 
 Some Markdown viewers may strip the player or caption track. Download the video and matching caption file together for a WebVTT-capable player. [Media verification notes](../resources/video-verification.md).
 
-### Pop quiz
+<course-quiz id="serve-allergies">
+  <prompt>What should you check before serving?</prompt>
+  <choice id="allergies-and-labels" correct feedback="Check guests’ allergies and every ingredient label, including frosting and decorations. If you cannot confirm an ingredient is safe for a guest, do not promise it is.">Guests’ allergies and all ingredient labels</choice>
+  <choice id="nuts-only" feedback="Nuts are not the only allergen. This cake contains wheat, eggs and milk, and the frosting or decorations may contain others.">Only whether the cake contains nuts</choice>
+  <choice id="small-slice-for-everyone" feedback="A small portion is not an allergy safeguard. Check guests’ allergies and all ingredient labels first.">Nothing, everyone can have a small slice</choice>
+  <choice id="frosting-looks-fresh" feedback="Appearance does not identify allergens. Read all ingredient labels and check guests’ allergies.">Only whether the frosting looks fresh</choice>
+  <choice id="eaten-cake-before" feedback="Previous experience with cake does not tell you whether these ingredients are safe for a guest. Check allergies and labels.">Whether guests have eaten cake before</choice>
+</course-quiz>
 
-{% pop-quiz
-  id="serve-allergies"
-  question="What should you check before serving?"
-  choices=[{"id": "allergies-and-labels", "label": "Guests’ allergies and all ingredient labels", "feedback": "Correct! Check guests’ allergies and every ingredient label, including frosting and decorations. If you cannot confirm an ingredient is safe for a guest, do not promise it is."}, {"id": "nuts-only", "label": "Only whether the cake contains nuts", "feedback": "Nuts are not the only allergen. This cake contains wheat, eggs and milk, and the frosting or decorations may contain others."}, {"id": "small-slice-for-everyone", "label": "Nothing, everyone can have a small slice", "feedback": "A small portion is not an allergy safeguard. Check guests’ allergies and all ingredient labels first."}, {"id": "frosting-looks-fresh", "label": "Only whether the frosting looks fresh", "feedback": "Appearance does not identify allergens. Read all ingredient labels and check guests’ allergies."}, {"id": "eaten-cake-before", "label": "Whether guests have eaten cake before", "feedback": "Previous experience with cake does not tell you whether these ingredients are safe for a guest. Check allergies and labels."}]
-  answer="allergies-and-labels"
-  mode="practice"
-%}
-
-**Pop quiz: What should you check before serving?**
-
-1. Guests’ allergies and all ingredient labels
-2. Only whether the cake contains nuts
-3. Nothing, everyone can have a small slice
-4. Only whether the frosting looks fresh
-5. Whether guests have eaten cake before
-
-Choose one answer and tell your agent. This is optional practice: you may retry or skip it. A correct answer does not complete the exercise or verify a kitchen action.
-
-{% /pop-quiz %}
-
-Continue the conversation: Are you serving the cake now or preparing it for later, and what did you communicate about ingredients?
+<course-question id="serving">
+  <prompt>Are you serving the cake now or preparing it for later, and what did you communicate about ingredients?</prompt>
+  <goal>The student should have shared the wheat, egg, and milk content and anything in the frosting or decorations. If they're serving later, have them follow the frosting label for storage, and don't assume guests have eaten it.</goal>
+</course-question>
 
 ---
 
@@ -62,8 +52,19 @@ Continue the conversation: Are you serving the cake now or preparing it for late
 
 Tell your agent whether you served it now or prepared it for later. What did you learn about mixing, and what would you change next time? A dry or dense result is useful evidence, not something to hide; note it before revising this experimental recipe.
 
+<course-teach-back id="bake-again">
+  <prompt>How would you tell a friend to mix the batter and check that the cake is done?</prompt>
+  <rubric>
+    <criterion>Stop folding when no dry flour remains. A few lumps are fine.</criterion>
+    <criterion>Check the center and a skewer for doneness rather than relying on the timer or the top's color.</criterion>
+  </rubric>
+</course-teach-back>
+
 ## Tidy up
 
 Check the oven is off. Wash bowls, utensils, and counters, and put ingredients away. Follow ingredient and frosting storage instructions for leftovers. Cleanup is encouraged but does not block course completion.
 
-Continue the conversation: What would you change next time, and would you like to tidy up now or leave cleanup for later?
+<course-question id="reflection">
+  <prompt>What would you change next time, and would you like to tidy up now or leave cleanup for later?</prompt>
+  <goal>Record the student's reflection. Cleanup is optional: if they tidy up now, have them check the oven is off and follow the storage notes. If later, remind them to keep the oven off and follow the storage instructions.</goal>
+</course-question>

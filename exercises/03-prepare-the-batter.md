@@ -1,7 +1,8 @@
 ---
 description: "Combine the ingredients gently and learn what ready-to-bake batter looks like."
 agent-instructions: |
-  Use the authored pop quiz as optional practice, preserving its choice order and stable IDs. Ask for one answer, wait, then give the selected feedback. Never use a quiz answer as proof of physical completion.
+  Ask each interactive component when you reach it and wait for the learner's reply. Show quiz prompts and choices as written, in order. Answers and explanations are knowledge checks, never proof that a kitchen action happened.
+  The stop-mixing quiz is required: after a wrong answer, give its feedback and let the learner try again before moving on. A correct answer still doesn't verify the batter.
   Adapt to the learner's preferred detail level: for just the next step, give one short action; for explain why, explain the relevant technique before that action. Confirm the specified equipment is available and pause for incompatible pan or oven setups. Let the learner change detail level anytime.
   Ask the learner to predict when they should stop mixing before combining wet and dry. Default completion: wait for learner confirmation that all measured ingredients are incorporated and no dry flour remains after scraping the bowl. Small lumps are acceptable. Never require tasting. Alternative checks are in ../resources/batter-interactions.md; a correct quiz alone does not verify physical completion.
 ---
@@ -15,6 +16,20 @@ In the first bowl, whisk together **200 g flour, 150 g sugar, 8 g baking powder,
 ## Mix the wet ingredients
 
 In the second bowl, whisk **2 large eggs, 120 ml milk, 80 ml neutral oil, and 5 ml vanilla** until evenly combined.
+
+<course-matching id="which-bowl">
+  <prompt>Which bowl does each ingredient go in?</prompt>
+  <target id="dry">The dry bowl</target>
+  <target id="wet">The wet bowl</target>
+  <item match="dry">Flour</item>
+  <item match="dry">Sugar</item>
+  <item match="dry">Baking powder</item>
+  <item match="dry">Salt</item>
+  <item match="wet">Eggs</item>
+  <item match="wet">Milk</item>
+  <item match="wet">Neutral oil</item>
+  <item match="wet">Vanilla</item>
+</course-matching>
 
 ## Fold the batter
 
@@ -42,27 +57,17 @@ Some Markdown viewers, including GitHub, may strip the player or its caption tra
 
 [Video provenance and verification](../resources/video-verification.md).
 
-### Pop quiz
+<course-quiz id="batter-stop-mixing" required>
+  <prompt>When should you stop mixing?</prompt>
+  <choice id="perfectly-smooth" feedback="A few small lumps are fine. Extra mixing can make the cake tougher; look for dry flour instead of perfect smoothness.">When the batter is perfectly smooth</choice>
+  <choice id="no-dry-flour" correct feedback="A few small lumps are fine. Extra mixing can make the cake tougher. Pour wet into dry, fold from the bottom over the top, and turn the bowl as you go. How does your batter look now?">When no dry flour remains</choice>
+  <choice id="five-more-minutes" feedback="Use the batter as your guide, not a fixed mixing time. Stop once no dry flour remains after checking the sides and bottom.">After five more minutes</choice>
+</course-quiz>
 
-{% pop-quiz
-  id="batter-stop-mixing"
-  question="When should you stop mixing?"
-  choices=[{"id": "perfectly-smooth", "label": "When the batter is perfectly smooth", "feedback": "A few small lumps are fine. Extra mixing can make the cake tougher; look for dry flour instead of perfect smoothness."}, {"id": "no-dry-flour", "label": "When no dry flour remains", "feedback": "Correct! Exactly, a few small lumps are fine. Extra mixing can make the cake tougher. Pour wet into dry, fold from the bottom over the top, and turn the bowl as you go. How does your batter look now?"}, {"id": "five-more-minutes", "label": "After five more minutes", "feedback": "Use the batter as your guide, not a fixed mixing time. Stop once no dry flour remains after checking the sides and bottom."}]
-  answer="no-dry-flour"
-  mode="practice"
-%}
-
-**Pop quiz: When should you stop mixing?**
-
-1. When the batter is perfectly smooth
-2. When no dry flour remains
-3. After five more minutes
-
-Choose one answer and tell your agent. This is optional practice: you may retry or skip it. A correct answer does not complete the exercise or verify a kitchen action.
-
-{% /pop-quiz %}
-
-Continue the conversation: What do you see after gently folding and scraping the sides and bottom of the bowl?
+<course-question id="mixing">
+  <prompt>What do you see after gently folding and scraping the sides and bottom of the bowl?</prompt>
+  <goal>No dry flour with a few small lumps is fine: move on to the final batter check. If dry flour remains, have the student fold a few more times, scrape the sides and bottom, and look again. If they ask why lumps are fine, explain that extra mixing can make the cake tougher.</goal>
+</course-question>
 
 ---
 
@@ -72,4 +77,7 @@ Scrape the bottom once more. Look for dry flour pockets. If you see any, fold a 
 
 Tell your agent what you see or say **“My batter is ready.”** If it seems unusually dry or separated, pause and review what you added. Keep this step active until you have checked it. Once ready, proceed directly to baking.
 
-Continue the conversation: After scraping the bowl, is your batter incorporated with no dry flour remaining and ready to go straight into the pan?
+<course-question id="batter-check">
+  <prompt>After scraping the bowl, is your batter incorporated with no dry flour remaining and ready to go straight into the pan?</prompt>
+  <goal>Move on to baking once the student reports the batter is ready. If it still seems dry or separated, pause and review what they added, and keep this exercise open until the batter check is resolved.</goal>
+</course-question>
