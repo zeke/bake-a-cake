@@ -17,7 +17,7 @@ The recipe is an original, untested teaching example, not a kitchen-tested recip
 
 ## Interactive components
 
-The exercises use the spec's interactive components. The course pins course-spec to [6aa51b3](https://github.com/agentschools/course-spec/blob/6aa51b36f5ff4076cb488e71e93bdd4bee21ef56/SPEC.md), the head of [agentschools/course-spec#27](https://github.com/agentschools/course-spec/pull/27), which adds video transcripts, as a dev dependency in `package.json`. The tests lint the course with it and check the components with its parser. See [AGENTS.md](AGENTS.md) for how to run them.
+The exercises use the spec's interactive components. The course pins [@agentschools/course-spec](https://www.npmjs.com/package/@agentschools/course-spec) to [v1.2.0](https://github.com/agentschools/course-spec/blob/v1.2.0/SPEC.md), the first release with video transcripts, as a dev dependency in `package.json`. The tests lint the course with it and check the components with its parser. See [AGENTS.md](AGENTS.md) for how to run them.
 
 - `course-question`: each exercise has two sections separated by a `---` break, and each section ends with an open question. Its `<goal>` tells the agent what to listen for and when to wait instead of moving on.
 - `course-quiz`: True/False on lining the pan, multiple choice on mixing, doneness and serving, and a short answer on how long to keep baking. The stop-mixing quiz is `required`; the rest are practice.

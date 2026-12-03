@@ -8,7 +8,7 @@
     "test": "script/test"
   },
   "devDependencies": {
-    "@agentschools/course-spec": "github:agentschools/course-spec#6aa51b36f5ff4076cb488e71e93bdd4bee21ef56",
+    "@agentschools/course-spec": "1.2.0",
     "zod": "4.5.4"
   }
 }
