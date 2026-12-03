@@ -45,11 +45,11 @@ This 20-second AI-generated demonstration illustrates folding and the stopping p
 
 <video controls preload="metadata" poster="../assets/prepare-the-batter.png" width="100%">
   <source src="../assets/prepare-the-batter.mp4" type="video/mp4">
-  <track kind="captions" src="../assets/prepare-the-batter.en.vtt" srclang="en" label="English" default>
+  <track kind="captions" src="../assets/prepare-the-batter.vtt" srclang="en" label="English" default>
   Your viewer does not support embedded video. Use the links below.
 </video>
 
-[Watch or download the video](../assets/prepare-the-batter.mp4) · [English captions](../assets/prepare-the-batter.en.vtt) · [Poster](../assets/prepare-the-batter.png) · [Transcript](../assets/prepare-the-batter.transcript.txt)
+[Watch or download the video](../assets/prepare-the-batter.mp4) · [English captions](../assets/prepare-the-batter.vtt) · [Poster](../assets/prepare-the-batter.png) · [Transcript](../assets/prepare-the-batter.transcript.txt)
 
 Some Markdown viewers, including GitHub, may strip the player or its caption track. Download the video and caption file together, keeping their matching basenames, and open them in a player that supports WebVTT.
 

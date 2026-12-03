@@ -34,11 +34,11 @@ This 20-second AI-generated illustration supports the technique above; it is not
 
 <video controls preload="metadata" poster="../assets/decorate-the-cake.png" width="100%">
   <source src="../assets/decorate-the-cake.mp4" type="video/mp4">
-  <track kind="captions" src="../assets/decorate-the-cake.en.vtt" srclang="en" label="English" default>
+  <track kind="captions" src="../assets/decorate-the-cake.vtt" srclang="en" label="English" default>
   Your viewer does not support embedded video. Use the links below.
 </video>
 
-[Watch or download](../assets/decorate-the-cake.mp4) · [English captions](../assets/decorate-the-cake.en.vtt) · [Poster](../assets/decorate-the-cake.png) · [Transcript](../assets/decorate-the-cake.transcript.txt)
+[Watch or download](../assets/decorate-the-cake.mp4) · [English captions](../assets/decorate-the-cake.vtt) · [Poster](../assets/decorate-the-cake.png) · [Transcript](../assets/decorate-the-cake.transcript.txt)
 
 **Transcript:** Make sure your cake is completely cool before adding frosting. Spread a thin layer gently across the top, turning the plate as you work. Add a little more where needed, then finish with a simple swirl or a few sprinkles.
 

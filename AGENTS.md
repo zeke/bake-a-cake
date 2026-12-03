@@ -8,7 +8,9 @@ The initial format review used course-spec commit `c06dfd70a2f469d6ce0e1d023ad73
 
 Physical actions belong to the learner. Never claim an agent has observed a kitchen action or verified food safety from a chat answer. Report evidence honestly. A quiz is a knowledge check, not proof that baking happened. Keep quantities, pan size, temperature, and timing consistent across lessons. Preserve the recipe's untested status until a real test bake is documented.
 
-Exercises use the interactive components (`course-question`, `course-quiz`, `course-matching`, `course-teach-back`) from the unmerged agentschools/course-spec#20, pinned by exact commit as the `@agentschools/course-spec` dev dependency in `package.json`. Consult that snapshot's SPEC.md as well as canonical main before editing them. To move the pin, update `package.json` with `npm install`, then the commit link in README.md. Preserve quiz choice order and stable IDs, keep answers separate from physical completion, and preserve all existing media links.
+Exercises use the interactive components (`course-question`, `course-quiz`, `course-matching`, `course-teach-back`) from course-spec, pinned by exact commit as the `@agentschools/course-spec` dev dependency in `package.json`. The pin is the head of agentschools/course-spec#27, which adds video transcripts; move it to a release once that merges. Consult that snapshot's SPEC.md as well as canonical main before editing them. To move the pin, update `package.json` with `npm install`, then the commit link in README.md. Preserve quiz choice order and stable IDs, keep answers separate from physical completion, and preserve all existing media links.
+
+Each lesson video's WebVTT captions are its transcript: `assets/<stem>.vtt` next to `assets/<stem>.mp4`, with no language suffix, as the spec's Videos section requires. The linter fails on a `.vtt` without a matching video.
 
 Keep this file current when course structure or media conventions change. Celebration candidates and superseded attempts live in `assets/celebration/`; keep publication copies free of private source references and embedded generation inputs.
 

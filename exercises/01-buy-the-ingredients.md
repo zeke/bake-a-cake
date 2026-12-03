@@ -55,11 +55,11 @@ This 20-second AI-generated illustration supports the technique above; it is not
 
 <video controls preload="metadata" poster="../assets/buy-the-ingredients.png" width="100%">
   <source src="../assets/buy-the-ingredients.mp4" type="video/mp4">
-  <track kind="captions" src="../assets/buy-the-ingredients.en.vtt" srclang="en" label="English" default>
+  <track kind="captions" src="../assets/buy-the-ingredients.vtt" srclang="en" label="English" default>
   Your viewer does not support embedded video. Use the links below.
 </video>
 
-[Watch or download](../assets/buy-the-ingredients.mp4) · [English captions](../assets/buy-the-ingredients.en.vtt) · [Poster](../assets/buy-the-ingredients.png) · [Transcript](../assets/buy-the-ingredients.transcript.txt)
+[Watch or download](../assets/buy-the-ingredients.mp4) · [English captions](../assets/buy-the-ingredients.vtt) · [Poster](../assets/buy-the-ingredients.png) · [Transcript](../assets/buy-the-ingredients.transcript.txt)
 
 **Transcript:** Gather your ingredients before you start, flour, sugar, baking powder, salt, eggs, milk, oil, and vanilla. Check the baking powder's date and read allergen labels. Set out your bowls, scales, and cake pan so nothing interrupts you once mixing begins.
 

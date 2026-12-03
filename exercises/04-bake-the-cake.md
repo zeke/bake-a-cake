@@ -22,11 +22,11 @@ This 20-second AI-generated illustration supports the technique above; it is not
 
 <video controls preload="metadata" poster="../assets/bake-the-cake.png" width="100%">
   <source src="../assets/bake-the-cake.mp4" type="video/mp4">
-  <track kind="captions" src="../assets/bake-the-cake.en.vtt" srclang="en" label="English" default>
+  <track kind="captions" src="../assets/bake-the-cake.vtt" srclang="en" label="English" default>
   Your viewer does not support embedded video. Use the links below.
 </video>
 
-[Watch or download](../assets/bake-the-cake.mp4) · [English captions](../assets/bake-the-cake.en.vtt) · [Poster](../assets/bake-the-cake.png) · [Transcript](../assets/bake-the-cake.transcript.txt)
+[Watch or download](../assets/bake-the-cake.mp4) · [English captions](../assets/bake-the-cake.vtt) · [Poster](../assets/bake-the-cake.png) · [Transcript](../assets/bake-the-cake.transcript.txt)
 
 **Transcript:** The timer is a reminder to check, not proof the cake is done. Insert a thin skewer into the center and pull it straight out. It should have no wet batter. Use dry oven mitts and let the cake cool before frosting.
 

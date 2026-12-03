@@ -22,11 +22,11 @@ This 20-second AI-generated illustration supports the technique above; it is not
 
 <video controls preload="metadata" poster="../assets/serve-to-guests.png" width="100%">
   <source src="../assets/serve-to-guests.mp4" type="video/mp4">
-  <track kind="captions" src="../assets/serve-to-guests.en.vtt" srclang="en" label="English" default>
+  <track kind="captions" src="../assets/serve-to-guests.vtt" srclang="en" label="English" default>
   Your viewer does not support embedded video. Use the links below.
 </video>
 
-[Watch or download](../assets/serve-to-guests.mp4) · [English captions](../assets/serve-to-guests.en.vtt) · [Poster](../assets/serve-to-guests.png) · [Transcript](../assets/serve-to-guests.transcript.txt)
+[Watch or download](../assets/serve-to-guests.mp4) · [English captions](../assets/serve-to-guests.vtt) · [Poster](../assets/serve-to-guests.png) · [Transcript](../assets/serve-to-guests.transcript.txt)
 
 **Transcript:** Check your guests' allergies before offering cake, and mention the wheat, eggs, milk, and frosting ingredients. Cut small wedges with a clean knife, then lift each slice onto a plate. Cover any leftovers, and follow the frosting label's storage instructions.
 

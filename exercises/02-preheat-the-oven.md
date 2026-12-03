@@ -22,11 +22,11 @@ This 20-second AI-generated illustration supports the technique above; it is not
 
 <video controls preload="metadata" poster="../assets/preheat-the-oven.png" width="100%">
   <source src="../assets/preheat-the-oven.mp4" type="video/mp4">
-  <track kind="captions" src="../assets/preheat-the-oven.en.vtt" srclang="en" label="English" default>
+  <track kind="captions" src="../assets/preheat-the-oven.vtt" srclang="en" label="English" default>
   Your viewer does not support embedded video. Use the links below.
 </video>
 
-[Watch or download](../assets/preheat-the-oven.mp4) · [English captions](../assets/preheat-the-oven.en.vtt) · [Poster](../assets/preheat-the-oven.png) · [Transcript](../assets/preheat-the-oven.transcript.txt)
+[Watch or download](../assets/preheat-the-oven.mp4) · [English captions](../assets/preheat-the-oven.vtt) · [Poster](../assets/preheat-the-oven.png) · [Transcript](../assets/preheat-the-oven.transcript.txt)
 
 **Transcript:** Set a conventional oven to 175 degrees Celsius or 350 Fahrenheit. While it warms, lightly grease your pan, line the bottom with baking parchment, and grease the paper. Wait for the oven's ready indicator before baking.
 
