@@ -24,7 +24,7 @@ Local Chrome playback and visible rendering of the revised English caption track
 
 ## All six lesson media sets
 
-Each current clip is 20.042 seconds at 1280 × 720 with H.264 video and AAC audio. Posters are first frames from their corresponding accepted clips. Each same-stem asset set contains `.mp4`, `.png`, `.en.vtt`, and `.transcript.txt`. Captions are transcribed from actual generated audio, not copied from requested narration. All six videos fully decode; all cue bounds/order and transcript text matches pass. Browser playback and visible English captions were checked separately for all six sets in local Chrome. No human audio-listening sign-off is claimed.
+Each current clip is 20.042 seconds at 1280 × 720 with H.264 video and AAC audio. Posters are first frames from their corresponding accepted clips. Each same-stem asset set contains `.mp4`, `.png`, `.vtt`, and `.transcript.txt`. Captions are transcribed from actual generated audio, not copied from requested narration. All six videos fully decode; all cue bounds/order and transcript text matches pass. Browser playback and visible English captions were checked separately for all six sets in local Chrome. No human audio-listening sign-off is claimed.
 
 | Exercise | Verified insertion point | Correct local asset stem | Captions |
 | --- | --- | --- | --- |

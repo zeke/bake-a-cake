@@ -2,9 +2,9 @@
 
 An example course for experimenting with agent-guided learning: six small steps from buying ingredients to serving a cake. Start with [COURSE.md](COURSE.md).
 
-This is a public experimental course for trying agent-guided lessons and media. It uses the [Agent Schools course format](https://github.com/agentschools/course-spec/blob/main/SPEC.md) plus the unmerged interactive components proposal below. Public visibility is not evidence of tested school enrollment or renderer support.
+This is a public experimental course for trying agent-guided lessons and media. It uses the [Agent Schools course format](https://github.com/agentschools/course-spec/blob/main/SPEC.md) including its interactive components and video transcripts. Public visibility is not evidence of tested school enrollment or renderer support.
 
-[Interaction examples](resources/batter-interactions.md) explore three ways to finish the batter step. All six exercises now include a 20-second generated demonstration, matching poster, English captions and actual-audio transcript. [Media verification](resources/video-verification.md) documents checks and limitations; [the manifest](resources/media-manifest.json) records exact assets. No learner progress is stored in this repository.
+[Interaction examples](resources/batter-interactions.md) explore three ways to finish the batter step. All six exercises now include a 20-second generated demonstration, matching poster, English captions and actual-audio transcript. Each video's WebVTT captions sit next to it with the same name (`prepare-the-batter.mp4` and `prepare-the-batter.vtt`), which is where the spec says agents look for a video's transcript. [Media verification](resources/video-verification.md) documents checks and limitations; [the manifest](resources/media-manifest.json) records exact assets. No learner progress is stored in this repository.
 
 - [Buy the ingredients](exercises/01-buy-the-ingredients.md)
 - [Preheat the oven](exercises/02-preheat-the-oven.md)
@@ -17,7 +17,7 @@ The recipe is an original, untested teaching example, not a kitchen-tested recip
 
 ## Interactive components
 
-The exercises use the interactive components proposed in [agentschools/course-spec#20](https://github.com/agentschools/course-spec/pull/20), which is open and unmerged. They're pinned to its head commit, [83d8717](https://github.com/agentschools/course-spec/blob/83d8717ad88a8b0b2a028e20c802ab92733758be/SPEC.md#interactive-components), as a dev dependency in `package.json`. The tests lint the course with it and check the components with its parser. See [AGENTS.md](AGENTS.md) for how to run them.
+The exercises use the spec's interactive components. The course pins [@agentschools/course-spec](https://www.npmjs.com/package/@agentschools/course-spec) to [v1.2.0](https://github.com/agentschools/course-spec/blob/v1.2.0/SPEC.md), the first release with video transcripts, as a dev dependency in `package.json`. The tests lint the course with it and check the components with its parser. See [AGENTS.md](AGENTS.md) for how to run them.
 
 - `course-question`: each exercise has two sections separated by a `---` break, and each section ends with an open question. Its `<goal>` tells the agent what to listen for and when to wait instead of moving on.
 - `course-quiz`: True/False on lining the pan, multiple choice on mixing, doneness and serving, and a short answer on how long to keep baking. The stop-mixing quiz is `required`; the rest are practice.
